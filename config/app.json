@@ -1,6 +1,6 @@
 {
-  "appName": "Web App",
-  "packageName": "com.example.webapp",
+  "appName": "SUNTIK ALL SOSMED",
+  "packageName": "com.web2apk.suntikallsosmedbajq",
   "orientation": "auto",
-  "permissions": ["internet", "network_state"]
+  "permissions": []
 }
